@@ -1,0 +1,7 @@
+# Disable directory listing
+Options -Indexes
+
+# Protect sensitive folders (extra safety net; config/includes are outside webroot ideally)
+<FilesMatch "\.(sql|md)$">
+    Require all denied
+</FilesMatch>
