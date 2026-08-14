@@ -133,13 +133,3 @@ This follows a clean, lightweight **MVC-style separation**:
 - `FLAT200` — flat ₹200 off (min order ₹1500)
 
 ---
-
-## 🔧 Notes & Next Steps for Production
-
-- Set `display_errors` to `0` in `config/config.php` before deploying live.
-- Move `config/`, `includes/`, and `database/` outside the public web root in a real deployment, or tighten `.htaccess` rules further.
-- Add a real `RAZORPAY_KEY_SECRET` and switch to live keys only when ready to accept real payments (test mode keys never charge real money).
-- Consider adding email notifications (order confirmation, shipping updates) via PHPMailer.
-- All uploaded images are stored in `uploads/products/` — back this folder up separately from the database.
-
-Enjoy building on top of ShopEase! 🛍️
