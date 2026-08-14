@@ -125,9 +125,7 @@ This follows a clean, lightweight **MVC-style separation**:
 
 ---
 
-## 🔄 Already imported the database before?
 
-If you imported `schema.sql` before the UPI Demo payment option was added, run `database/migration_add_upi_demo.sql` in phpMyAdmin (or `mysql -u root ecommerce_db < database/migration_add_upi_demo.sql`) to update the `orders` table — otherwise a fresh import of `schema.sql` already includes it.
 
 ## 🧪 Try the demo coupons
 
